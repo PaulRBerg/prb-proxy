@@ -163,7 +163,7 @@ jobs:
         run: "bun install"
 
       - name: "Run Slither"
-        uses: "crytic/slither-action@v0.3.0"
+        uses: "crytic/slither-action@v0.4.2"
         id: "slither-run"
         with:
           fail-on: "none" # Required to avoid failing the CI run regardless of findings
