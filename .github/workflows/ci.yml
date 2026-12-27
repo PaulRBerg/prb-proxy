@@ -167,6 +167,7 @@ jobs:
         id: "slither-run"
         with:
           fail-on: "none" # Required to avoid failing the CI run regardless of findings
+          node-version: "24.24.0"
           sarif: "results.sarif"
 
       - name: "Upload SARIF file"
