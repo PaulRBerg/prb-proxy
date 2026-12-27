@@ -21,7 +21,9 @@ jobs:
         uses: "foundry-rs/foundry-toolchain@v1"
 
       - name: "Install Bun"
-        uses: "oven-sh/setup-bun@v1"
+        uses: "oven-sh/setup-bun@v2.2.0"
+        with:
+          bun-version: "1.5.0"
 
       - name: "Install the Node.js dependencies"
         run: "bun install"
@@ -46,7 +48,9 @@ jobs:
         uses: "foundry-rs/foundry-toolchain@v1"
 
       - name: "Install Bun"
-        uses: "oven-sh/setup-bun@v1"
+        uses: "oven-sh/setup-bun@v2.2.0"
+        with:
+          bun-version: "1.5.0"
 
       - name: "Install the Node.js dependencies"
         run: "bun install"
